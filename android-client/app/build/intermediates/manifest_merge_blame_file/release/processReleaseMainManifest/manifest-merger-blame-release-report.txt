@@ -1,0 +1,363 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.streamlinux.client"
+4    android:versionCode="7"
+5    android:versionName="2.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Network permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:6:5-67
+12-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:7:5-79
+13-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:8:5-76
+14-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:8:22-73
+15    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+15-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:9:5-86
+15-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:9:22-83
+16
+17    <!-- Camera for QR scanning -->
+18    <uses-permission android:name="android.permission.CAMERA" />
+18-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:12:5-65
+18-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:12:22-62
+19
+20    <!-- Wake lock for streaming -->
+21    <uses-permission android:name="android.permission.WAKE_LOCK" />
+21-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:15:5-68
+21-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:15:22-65
+22
+23    <!-- Keep screen on -->
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+24-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:18:5-77
+24-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:18:22-74
+25    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+25-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:19:5-92
+25-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:19:22-89
+26
+27    <!-- Audio settings control -->
+28    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+28-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:22:5-80
+28-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:22:22-77
+29
+30    <!-- Bluetooth audio routing -->
+31    <uses-permission
+31-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:25:5-95
+32        android:name="android.permission.BLUETOOTH"
+32-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:25:22-65
+33        android:maxSdkVersion="30" />
+33-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:25:66-92
+34    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+34-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:26:5-76
+34-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:26:22-73
+35
+36    <!-- Biometric authentication -->
+37    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+37-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:29:5-72
+37-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:29:22-69
+38    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+38-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:30:5-74
+38-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:30:22-71
+39
+40    <!-- High-frequency sensor sampling for gyroscope head-look -->
+41    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS" />
+41-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:33:5-85
+41-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:33:22-82
+42
+43    <uses-feature
+43-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:35:5-85
+44        android:name="android.hardware.camera"
+44-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:35:19-57
+45        android:required="false" />
+45-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:35:58-82
+46
+47    <permission
+47-->[androidx.core:core:1.15.0] /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+48        android:name="com.streamlinux.client.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+48-->[androidx.core:core:1.15.0] /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+49        android:protectionLevel="signature" />
+49-->[androidx.core:core:1.15.0] /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+50
+51    <uses-permission android:name="com.streamlinux.client.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+51-->[androidx.core:core:1.15.0] /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+51-->[androidx.core:core:1.15.0] /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+52
+53    <application
+53-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:37:5-93:19
+54        android:name="com.streamlinux.client.StreamLinuxApp"
+54-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:38:9-39
+55        android:allowBackup="true"
+55-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:39:9-35
+56        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+56-->[androidx.core:core:1.15.0] /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+57        android:dataExtractionRules="@xml/data_extraction_rules"
+57-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:42:9-65
+58        android:extractNativeLibs="true"
+59        android:fullBackupContent="@xml/backup_rules"
+59-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:43:9-54
+60        android:hardwareAccelerated="true"
+60-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:49:9-43
+61        android:icon="@mipmap/ic_launcher"
+61-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:44:9-43
+62        android:label="@string/app_name"
+62-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:45:9-41
+63        android:networkSecurityConfig="@xml/network_security_config"
+63-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:41:9-69
+64        android:roundIcon="@mipmap/ic_launcher_round"
+64-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:46:9-54
+65        android:supportsRtl="true"
+65-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:47:9-35
+66        android:theme="@style/Theme.StreamLinux"
+66-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:48:9-49
+67        android:usesCleartextTraffic="false" >
+67-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:40:9-45
+68        <activity
+68-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:52:9-61:20
+69            android:name="com.streamlinux.client.MainActivity"
+69-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:53:13-41
+70            android:exported="true"
+70-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:54:13-36
+71            android:screenOrientation="portrait"
+71-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:55:13-49
+72            android:theme="@style/Theme.StreamLinux" >
+72-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:56:13-53
+73            <intent-filter>
+73-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:57:13-60:29
+74                <action android:name="android.intent.action.MAIN" />
+74-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:58:17-69
+74-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:58:25-66
+75
+76                <category android:name="android.intent.category.LAUNCHER" />
+76-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:59:17-77
+76-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:59:27-74
+77            </intent-filter>
+78        </activity>
+79        <activity
+79-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:63:9-67:56
+80            android:name="com.streamlinux.client.ui.ConnectActivity"
+80-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:64:13-47
+81            android:exported="false"
+81-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:65:13-37
+82            android:screenOrientation="portrait"
+82-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:66:13-49
+83            android:theme="@style/Theme.StreamLinux" />
+83-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:67:13-53
+84        <activity
+84-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:69:9-73:56
+85            android:name="com.streamlinux.client.ui.QRScanActivity"
+85-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:70:13-46
+86            android:exported="false"
+86-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:71:13-37
+87            android:screenOrientation="portrait"
+87-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:72:13-49
+88            android:theme="@style/Theme.StreamLinux" />
+88-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:73:13-53
+89        <activity
+89-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:75:9-80:67
+90            android:name="com.streamlinux.client.ui.StreamActivity"
+90-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:76:13-46
+91            android:configChanges="orientation|screenSize|keyboardHidden"
+91-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:78:13-74
+92            android:exported="false"
+92-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:77:13-37
+93            android:screenOrientation="userLandscape"
+93-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:79:13-54
+94            android:theme="@style/Theme.StreamLinux.Fullscreen" />
+94-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:80:13-64
+95        <activity
+95-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:82:9-86:56
+96            android:name="com.streamlinux.client.ui.SettingsActivity"
+96-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:83:13-48
+97            android:exported="false"
+97-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:84:13-37
+98            android:screenOrientation="portrait"
+98-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:85:13-49
+99            android:theme="@style/Theme.StreamLinux" />
+99-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:86:13-53
+100
+101        <service
+101-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:88:9-91:40
+102            android:name="com.streamlinux.client.service.StreamService"
+102-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:89:13-50
+103            android:exported="false"
+103-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:91:13-37
+104            android:foregroundServiceType="mediaPlayback" />
+104-->/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/AndroidManifest.xml:90:13-58
+105
+106        <!--
+107        Service for holding metadata. Cannot be instantiated.
+108        Metadata will be merged from other manifests.
+109        -->
+110        <service
+110-->[androidx.camera:camera-core:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/cffe5fc52377e6c1d8c7434653178ed0/transformed/camera-core-1.4.1/AndroidManifest.xml:29:9-33:78
+111            android:name="androidx.camera.core.impl.MetadataHolderService"
+111-->[androidx.camera:camera-core:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/cffe5fc52377e6c1d8c7434653178ed0/transformed/camera-core-1.4.1/AndroidManifest.xml:30:13-75
+112            android:enabled="false"
+112-->[androidx.camera:camera-core:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/cffe5fc52377e6c1d8c7434653178ed0/transformed/camera-core-1.4.1/AndroidManifest.xml:31:13-36
+113            android:exported="false" >
+113-->[androidx.camera:camera-core:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/cffe5fc52377e6c1d8c7434653178ed0/transformed/camera-core-1.4.1/AndroidManifest.xml:32:13-37
+114            <meta-data
+114-->[androidx.camera:camera-camera2:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/c5cef758aa8ca9a0e1065f9f6d86dd5f/transformed/camera-camera2-1.4.1/AndroidManifest.xml:30:13-32:89
+115                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+115-->[androidx.camera:camera-camera2:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/c5cef758aa8ca9a0e1065f9f6d86dd5f/transformed/camera-camera2-1.4.1/AndroidManifest.xml:31:17-103
+116                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+116-->[androidx.camera:camera-camera2:1.4.1] /home/mrvanguardia/.gradle/caches/transforms-4/c5cef758aa8ca9a0e1065f9f6d86dd5f/transformed/camera-camera2-1.4.1/AndroidManifest.xml:32:17-86
+117        </service>
+118        <service
+118-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/mrvanguardia/.gradle/caches/transforms-4/f31aad6be038821d5cd5e6d44786a58e/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:9:9-15:19
+119            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+119-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/mrvanguardia/.gradle/caches/transforms-4/f31aad6be038821d5cd5e6d44786a58e/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:10:13-91
+120            android:directBootAware="true"
+120-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+121            android:exported="false" >
+121-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/mrvanguardia/.gradle/caches/transforms-4/f31aad6be038821d5cd5e6d44786a58e/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:11:13-37
+122            <meta-data
+122-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/mrvanguardia/.gradle/caches/transforms-4/f31aad6be038821d5cd5e6d44786a58e/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:12:13-14:85
+123                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+123-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/mrvanguardia/.gradle/caches/transforms-4/f31aad6be038821d5cd5e6d44786a58e/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:13:17-120
+124                android:value="com.google.firebase.components.ComponentRegistrar" />
+124-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/mrvanguardia/.gradle/caches/transforms-4/f31aad6be038821d5cd5e6d44786a58e/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:14:17-82
+125            <meta-data
+125-->[com.google.mlkit:vision-common:17.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/040c40b3924d538ba1d965c8a8e0a795/transformed/vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+126                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+126-->[com.google.mlkit:vision-common:17.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/040c40b3924d538ba1d965c8a8e0a795/transformed/vision-common-17.3.0/AndroidManifest.xml:13:17-124
+127                android:value="com.google.firebase.components.ComponentRegistrar" />
+127-->[com.google.mlkit:vision-common:17.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/040c40b3924d538ba1d965c8a8e0a795/transformed/vision-common-17.3.0/AndroidManifest.xml:14:17-82
+128            <meta-data
+128-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+129                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+129-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+130                android:value="com.google.firebase.components.ComponentRegistrar" />
+130-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+131        </service>
+132
+133        <provider
+133-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+134            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+134-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+135            android:authorities="com.streamlinux.client.mlkitinitprovider"
+135-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+136            android:exported="false"
+136-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+137            android:initOrder="99" />
+137-->[com.google.mlkit:common:18.11.0] /home/mrvanguardia/.gradle/caches/transforms-4/3837f3f38e880440d0669e89874ceea1/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+138
+139        <activity
+139-->[com.google.android.gms:play-services-base:18.5.0] /home/mrvanguardia/.gradle/caches/transforms-4/4442e4c7a4b82ec8315bb15a658b59f0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+140            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+140-->[com.google.android.gms:play-services-base:18.5.0] /home/mrvanguardia/.gradle/caches/transforms-4/4442e4c7a4b82ec8315bb15a658b59f0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+141            android:exported="false"
+141-->[com.google.android.gms:play-services-base:18.5.0] /home/mrvanguardia/.gradle/caches/transforms-4/4442e4c7a4b82ec8315bb15a658b59f0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+142            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+142-->[com.google.android.gms:play-services-base:18.5.0] /home/mrvanguardia/.gradle/caches/transforms-4/4442e4c7a4b82ec8315bb15a658b59f0/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+143
+144        <meta-data
+144-->[com.google.android.gms:play-services-basement:18.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/78f32c0fab1a6a4a0233398e69189a16/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+145            android:name="com.google.android.gms.version"
+145-->[com.google.android.gms:play-services-basement:18.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/78f32c0fab1a6a4a0233398e69189a16/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+146            android:value="@integer/google_play_services_version" />
+146-->[com.google.android.gms:play-services-basement:18.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/78f32c0fab1a6a4a0233398e69189a16/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+147
+148        <provider
+148-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+149            android:name="androidx.startup.InitializationProvider"
+149-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+150            android:authorities="com.streamlinux.client.androidx-startup"
+150-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+151            android:exported="false" >
+151-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+152            <meta-data
+152-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+153                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+153-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+154                android:value="androidx.startup" />
+154-->[androidx.emoji2:emoji2:1.3.0] /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+155            <meta-data
+155-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mrvanguardia/.gradle/caches/transforms-4/8563bbfc88b107b4374b2e3ac843356c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+156                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+156-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mrvanguardia/.gradle/caches/transforms-4/8563bbfc88b107b4374b2e3ac843356c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+157                android:value="androidx.startup" />
+157-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/mrvanguardia/.gradle/caches/transforms-4/8563bbfc88b107b4374b2e3ac843356c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+158            <meta-data
+158-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+159                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+159-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+160                android:value="androidx.startup" />
+160-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+161        </provider>
+162
+163        <receiver
+163-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+164            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+165            android:directBootAware="false"
+165-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+166            android:enabled="true"
+166-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+167            android:exported="true"
+167-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+168            android:permission="android.permission.DUMP" >
+168-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+169            <intent-filter>
+169-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+170                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+170-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+170-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+171            </intent-filter>
+172            <intent-filter>
+172-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+173                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+173-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+173-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+174            </intent-filter>
+175            <intent-filter>
+175-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+176                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+176-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+176-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+177            </intent-filter>
+178            <intent-filter>
+178-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+179                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+179-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+179-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+180            </intent-filter>
+181        </receiver>
+182
+183        <service
+183-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /home/mrvanguardia/.gradle/caches/transforms-4/873850d8f443a39ad6c7dd38e55ab45a/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+184            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+184-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /home/mrvanguardia/.gradle/caches/transforms-4/873850d8f443a39ad6c7dd38e55ab45a/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+185            android:exported="false" >
+185-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /home/mrvanguardia/.gradle/caches/transforms-4/873850d8f443a39ad6c7dd38e55ab45a/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+186            <meta-data
+186-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /home/mrvanguardia/.gradle/caches/transforms-4/873850d8f443a39ad6c7dd38e55ab45a/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+187                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+187-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /home/mrvanguardia/.gradle/caches/transforms-4/873850d8f443a39ad6c7dd38e55ab45a/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+188                android:value="cct" />
+188-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /home/mrvanguardia/.gradle/caches/transforms-4/873850d8f443a39ad6c7dd38e55ab45a/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+189        </service>
+190        <service
+190-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+191            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+191-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+192            android:exported="false"
+192-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+193            android:permission="android.permission.BIND_JOB_SERVICE" >
+193-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+194        </service>
+195
+196        <receiver
+196-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+197            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+197-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
+198            android:exported="false" />
+198-->[com.google.android.datatransport:transport-runtime:2.2.6] /home/mrvanguardia/.gradle/caches/transforms-4/99dde484b9be6467474a00a638fe4175/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+199    </application>
+200
+201</manifest>

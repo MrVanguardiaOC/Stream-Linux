@@ -1,0 +1,72 @@
+com.streamlinux.client.app-animation-core-release-0 /home/mrvanguardia/.gradle/caches/transforms-4/076244e7b51491c994adadcb81298e9b/transformed/animation-core-release/res
+com.streamlinux.client.app-recyclerview-1.1.0-1 /home/mrvanguardia/.gradle/caches/transforms-4/0aa011c8482f822fa4145d5283247b5c/transformed/recyclerview-1.1.0/res
+com.streamlinux.client.app-animation-release-2 /home/mrvanguardia/.gradle/caches/transforms-4/0cbdf8e3593ed37e513ac44ecc2746f2/transformed/animation-release/res
+com.streamlinux.client.app-ui-tooling-preview-release-3 /home/mrvanguardia/.gradle/caches/transforms-4/10cd90afdcbd1ac9d634f3b3a362a068/transformed/ui-tooling-preview-release/res
+com.streamlinux.client.app-biometric-1.2.0-alpha05-4 /home/mrvanguardia/.gradle/caches/transforms-4/1207234949f7653bcd491e2301a3526f/transformed/biometric-1.2.0-alpha05/res
+com.streamlinux.client.app-camera-video-1.4.1-5 /home/mrvanguardia/.gradle/caches/transforms-4/1307cbb0500c2678a243c1ebbe7d7d00/transformed/camera-video-1.4.1/res
+com.streamlinux.client.app-core-ktx-1.15.0-6 /home/mrvanguardia/.gradle/caches/transforms-4/1aa75d47e6e7ed857afc6e65b13529ab/transformed/core-ktx-1.15.0/res
+com.streamlinux.client.app-constraintlayout-2.2.0-7 /home/mrvanguardia/.gradle/caches/transforms-4/1c2062ea8c266bb18e8a2806696a14cf/transformed/constraintlayout-2.2.0/res
+com.streamlinux.client.app-material-1.12.0-8 /home/mrvanguardia/.gradle/caches/transforms-4/29b55d466e321cd97285dea73ccf3477/transformed/material-1.12.0/res
+com.streamlinux.client.app-ui-text-release-9 /home/mrvanguardia/.gradle/caches/transforms-4/2d832b5eb8e79718bdc7d6046aae73d1/transformed/ui-text-release/res
+com.streamlinux.client.app-fragment-ktx-1.8.5-10 /home/mrvanguardia/.gradle/caches/transforms-4/3236235eaf9bf62948e5548fb86f1f19/transformed/fragment-ktx-1.8.5/res
+com.streamlinux.client.app-ui-util-release-11 /home/mrvanguardia/.gradle/caches/transforms-4/32e771a75bd965bc50833f3bdffe3ff6/transformed/ui-util-release/res
+com.streamlinux.client.app-viewpager2-1.0.0-12 /home/mrvanguardia/.gradle/caches/transforms-4/36c86f360c18580a4cf3e3eef888b7bb/transformed/viewpager2-1.0.0/res
+com.streamlinux.client.app-camera-lifecycle-1.4.1-13 /home/mrvanguardia/.gradle/caches/transforms-4/3a113bb227d8eae60717ed8e5ed64b2a/transformed/camera-lifecycle-1.4.1/res
+com.streamlinux.client.app-core-1.15.0-14 /home/mrvanguardia/.gradle/caches/transforms-4/3ce87a8fc936118f0cc8692ccf20d0b5/transformed/core-1.15.0/res
+com.streamlinux.client.app-lifecycle-viewmodel-release-15 /home/mrvanguardia/.gradle/caches/transforms-4/3d82432d3211757d27e50f48f36f68e9/transformed/lifecycle-viewmodel-release/res
+com.streamlinux.client.app-profileinstaller-1.4.0-16 /home/mrvanguardia/.gradle/caches/transforms-4/3dea8f33c9cae47cc4c2eb6d01c9b213/transformed/profileinstaller-1.4.0/res
+com.streamlinux.client.app-lifecycle-livedata-core-ktx-2.8.7-17 /home/mrvanguardia/.gradle/caches/transforms-4/3e203815232610f2c501ef1464f22cd1/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.streamlinux.client.app-core-runtime-2.2.0-18 /home/mrvanguardia/.gradle/caches/transforms-4/437870867f527f2a247dd376c196661b/transformed/core-runtime-2.2.0/res
+com.streamlinux.client.app-play-services-base-18.5.0-19 /home/mrvanguardia/.gradle/caches/transforms-4/4442e4c7a4b82ec8315bb15a658b59f0/transformed/play-services-base-18.5.0/res
+com.streamlinux.client.app-annotation-experimental-1.4.1-20 /home/mrvanguardia/.gradle/caches/transforms-4/48713fa0a38f007996e743c28189ed5d/transformed/annotation-experimental-1.4.1/res
+com.streamlinux.client.app-customview-poolingcontainer-1.0.0-21 /home/mrvanguardia/.gradle/caches/transforms-4/5318d19b6538c470726c61c4d06622b2/transformed/customview-poolingcontainer-1.0.0/res
+com.streamlinux.client.app-startup-runtime-1.1.1-22 /home/mrvanguardia/.gradle/caches/transforms-4/547786ad761ec440a611fdf3a54e61d1/transformed/startup-runtime-1.1.1/res
+com.streamlinux.client.app-transition-1.5.0-23 /home/mrvanguardia/.gradle/caches/transforms-4/5a27800d801ed3f37e9e4d9b5d41010e/transformed/transition-1.5.0/res
+com.streamlinux.client.app-ui-release-24 /home/mrvanguardia/.gradle/caches/transforms-4/5bb3011af686757e84a0f2207133c9dc/transformed/ui-release/res
+com.streamlinux.client.app-lifecycle-livedata-core-2.8.7-25 /home/mrvanguardia/.gradle/caches/transforms-4/5da5839fba3c88242429389896f4ff12/transformed/lifecycle-livedata-core-2.8.7/res
+com.streamlinux.client.app-material3-release-26 /home/mrvanguardia/.gradle/caches/transforms-4/5e418036444397be7a88e7b7fc06a671/transformed/material3-release/res
+com.streamlinux.client.app-ui-geometry-release-27 /home/mrvanguardia/.gradle/caches/transforms-4/5f0b1a08708299e59958b4c3c81fd4ed/transformed/ui-geometry-release/res
+com.streamlinux.client.app-drawerlayout-1.1.1-28 /home/mrvanguardia/.gradle/caches/transforms-4/664bae452ae9e86ef980a0222c9c6f5c/transformed/drawerlayout-1.1.1/res
+com.streamlinux.client.app-lifecycle-runtime-release-29 /home/mrvanguardia/.gradle/caches/transforms-4/6f95b311cdb69ecf48f64bff681c1764/transformed/lifecycle-runtime-release/res
+com.streamlinux.client.app-activity-compose-1.9.3-30 /home/mrvanguardia/.gradle/caches/transforms-4/7251f99359f6eafba8db044f840452c2/transformed/activity-compose-1.9.3/res
+com.streamlinux.client.app-graphics-path-1.0.1-31 /home/mrvanguardia/.gradle/caches/transforms-4/72a046754242b0b7a613d9b39812e45c/transformed/graphics-path-1.0.1/res
+com.streamlinux.client.app-savedstate-1.2.1-32 /home/mrvanguardia/.gradle/caches/transforms-4/7633399cf44a7ec9ad1fe2010d8d9d24/transformed/savedstate-1.2.1/res
+com.streamlinux.client.app-play-services-basement-18.4.0-33 /home/mrvanguardia/.gradle/caches/transforms-4/78f32c0fab1a6a4a0233398e69189a16/transformed/play-services-basement-18.4.0/res
+com.streamlinux.client.app-lifecycle-runtime-ktx-release-34 /home/mrvanguardia/.gradle/caches/transforms-4/83263c6a308fb7622bf3e0e3cb1ac7d2/transformed/lifecycle-runtime-ktx-release/res
+com.streamlinux.client.app-lifecycle-viewmodel-compose-release-35 /home/mrvanguardia/.gradle/caches/transforms-4/832a14e7edff155c78152b3b6a462467/transformed/lifecycle-viewmodel-compose-release/res
+com.streamlinux.client.app-lifecycle-process-2.8.7-36 /home/mrvanguardia/.gradle/caches/transforms-4/8563bbfc88b107b4374b2e3ac843356c/transformed/lifecycle-process-2.8.7/res
+com.streamlinux.client.app-tracing-1.2.0-37 /home/mrvanguardia/.gradle/caches/transforms-4/9127f8d8184325f5a77787aedacc504e/transformed/tracing-1.2.0/res
+com.streamlinux.client.app-foundation-layout-release-38 /home/mrvanguardia/.gradle/caches/transforms-4/92037ddc51abc81e5c426d823f7c1a78/transformed/foundation-layout-release/res
+com.streamlinux.client.app-lifecycle-viewmodel-savedstate-2.8.7-39 /home/mrvanguardia/.gradle/caches/transforms-4/95010e3d6bc86a2813488a8de7a47053/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.streamlinux.client.app-activity-1.9.3-40 /home/mrvanguardia/.gradle/caches/transforms-4/a6decba45ed1852032a370cc60d78465/transformed/activity-1.9.3/res
+com.streamlinux.client.app-ui-graphics-release-41 /home/mrvanguardia/.gradle/caches/transforms-4/ada300d986b26fa49701946f10adb113/transformed/ui-graphics-release/res
+com.streamlinux.client.app-fragment-1.8.5-42 /home/mrvanguardia/.gradle/caches/transforms-4/ade6db73fd2df7611407e1eae05f7aeb/transformed/fragment-1.8.5/res
+com.streamlinux.client.app-runtime-release-43 /home/mrvanguardia/.gradle/caches/transforms-4/b0e67f242ec453775917fb8808909859/transformed/runtime-release/res
+com.streamlinux.client.app-ui-unit-release-44 /home/mrvanguardia/.gradle/caches/transforms-4/b42a44014eadf0a534c41f68a2ae83d9/transformed/ui-unit-release/res
+com.streamlinux.client.app-lifecycle-viewmodel-ktx-2.8.7-45 /home/mrvanguardia/.gradle/caches/transforms-4/c05e2528048d44a4f363ef812b7f90c9/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.streamlinux.client.app-camera-camera2-1.4.1-46 /home/mrvanguardia/.gradle/caches/transforms-4/c5cef758aa8ca9a0e1065f9f6d86dd5f/transformed/camera-camera2-1.4.1/res
+com.streamlinux.client.app-coordinatorlayout-1.1.0-47 /home/mrvanguardia/.gradle/caches/transforms-4/c6c1acf6fc9a4ec0e09ca184e207b81b/transformed/coordinatorlayout-1.1.0/res
+com.streamlinux.client.app-material-icons-core-release-48 /home/mrvanguardia/.gradle/caches/transforms-4/c714b62a36b58b9cdfb9a3427f0da4f9/transformed/material-icons-core-release/res
+com.streamlinux.client.app-runtime-saveable-release-49 /home/mrvanguardia/.gradle/caches/transforms-4/ce55b4a2e064d491b6631ba2722fd9f5/transformed/runtime-saveable-release/res
+com.streamlinux.client.app-emoji2-1.3.0-50 /home/mrvanguardia/.gradle/caches/transforms-4/ce720be48c76531b834318dbaff623a3/transformed/emoji2-1.3.0/res
+com.streamlinux.client.app-camera-core-1.4.1-51 /home/mrvanguardia/.gradle/caches/transforms-4/cffe5fc52377e6c1d8c7434653178ed0/transformed/camera-core-1.4.1/res
+com.streamlinux.client.app-foundation-release-52 /home/mrvanguardia/.gradle/caches/transforms-4/e0fa582fed657bcd72fe1bcad4f65523/transformed/foundation-release/res
+com.streamlinux.client.app-camera-view-1.4.1-53 /home/mrvanguardia/.gradle/caches/transforms-4/e169d945de1930f507e3f6a37dcf41df/transformed/camera-view-1.4.1/res
+com.streamlinux.client.app-material-ripple-release-54 /home/mrvanguardia/.gradle/caches/transforms-4/e20f26684b0bd4d8c1ab223e407329ab/transformed/material-ripple-release/res
+com.streamlinux.client.app-appcompat-1.7.0-55 /home/mrvanguardia/.gradle/caches/transforms-4/e4112a6fc350b82ed6e7c99fa65325d7/transformed/appcompat-1.7.0/res
+com.streamlinux.client.app-appcompat-resources-1.7.0-56 /home/mrvanguardia/.gradle/caches/transforms-4/e4abed6e057ee80d83142434af5116d2/transformed/appcompat-resources-1.7.0/res
+com.streamlinux.client.app-savedstate-ktx-1.2.1-57 /home/mrvanguardia/.gradle/caches/transforms-4/e4bdc4037ccd933bc3a3d41d8add34ba/transformed/savedstate-ktx-1.2.1/res
+com.streamlinux.client.app-material-icons-extended-release-58 /home/mrvanguardia/.gradle/caches/transforms-4/e6223c32c6759dc82f867e4831dbf790/transformed/material-icons-extended-release/res
+com.streamlinux.client.app-tracing-ktx-1.2.0-59 /home/mrvanguardia/.gradle/caches/transforms-4/e7450969d8135956e33bc72e83a63195/transformed/tracing-ktx-1.2.0/res
+com.streamlinux.client.app-lifecycle-runtime-compose-release-60 /home/mrvanguardia/.gradle/caches/transforms-4/e7d5be4189d82cc041c0a9da14c02299/transformed/lifecycle-runtime-compose-release/res
+com.streamlinux.client.app-activity-ktx-1.9.3-61 /home/mrvanguardia/.gradle/caches/transforms-4/ef1a773093139d1d8a89adcd8ee245dc/transformed/activity-ktx-1.9.3/res
+com.streamlinux.client.app-cardview-1.0.0-62 /home/mrvanguardia/.gradle/caches/transforms-4/f7aaa4dac8e685ad4a9bf35f8ffd4303/transformed/cardview-1.0.0/res
+com.streamlinux.client.app-lifecycle-livedata-2.8.7-63 /home/mrvanguardia/.gradle/caches/transforms-4/f9ed9733556c873495cd4d729d5896a1/transformed/lifecycle-livedata-2.8.7/res
+com.streamlinux.client.app-emoji2-views-helper-1.3.0-64 /home/mrvanguardia/.gradle/caches/transforms-4/fb32618a69dbc070f2071ba1f11fe42f/transformed/emoji2-views-helper-1.3.0/res
+com.streamlinux.client.app-pngs-65 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/build/generated/res/pngs/release
+com.streamlinux.client.app-packageReleaseResources-66 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.streamlinux.client.app-packageReleaseResources-67 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.streamlinux.client.app-merged-not-compiled-resources-68 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/build/intermediates/merged-not-compiled-resources/release
+com.streamlinux.client.app-release-69 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.streamlinux.client.app-main-70 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/main/res
+com.streamlinux.client.app-release-71 /home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/src/release/res

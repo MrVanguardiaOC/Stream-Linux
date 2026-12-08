@@ -1,0 +1,4 @@
+#Fri Mar 13 16:12:33 AST 2026
+base.0=/home/mrvanguardia/Documentos/PROYECTOS/STREAMLINUX APP/android-client/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

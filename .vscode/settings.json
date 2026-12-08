@@ -1,0 +1,10 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "python.defaultInterpreterPath": "/usr/bin/python3",
+    "python.analysis.extraPaths": [
+        "/usr/lib64/python3.14/site-packages",
+        "/usr/lib/python3.14/site-packages",
+        "/usr/local/lib64/python3.14/site-packages",
+        "/usr/local/lib/python3.14/site-packages"
+    ]
+}

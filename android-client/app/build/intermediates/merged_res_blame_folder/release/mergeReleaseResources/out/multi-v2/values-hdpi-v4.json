@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.streamlinux.client.app-mergeReleaseResources-66:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/home/mrvanguardia/.gradle/caches/transforms-4/e4112a6fc350b82ed6e7c99fa65325d7/transformed/appcompat-1.7.0/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
